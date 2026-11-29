@@ -107,7 +107,7 @@ numbers from both metadatas are equal.
 =item *
 
 C<epoch> is added or bumped whenever a newer version breaks pacman's
-L<version comparison logic|https://man.archlinux.org/man/vercmp.8>.
+L<version comparison logic|https://man.archlinux.org/man/alpm-pkgver.7.en#Version_comparison>.
 
 =back
 

@@ -82,7 +82,7 @@ The following modules are highly recommended for performance but not required:
     - Contributor attributions are preserved and `pkgrel` is bumped whenever `pkgver`
     numbers from both metadatas are equal.
     - `epoch` is added or bumped whenever a newer version breaks pacman's
-    [version comparison logic](https://man.archlinux.org/man/vercmp.8).
+    [version comparison logic](https://man.archlinux.org/man/alpm-pkgver.7.en#Version_comparison).
 
     **Notes**
 
